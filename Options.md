@@ -17,6 +17,7 @@ false
 server.jar
 2048
 true
+unlimited
 ```
 Line 1: Language
 
@@ -29,6 +30,8 @@ Line 4: JAR file
 Line 5: RAM memory
 
 Line 6: Aikar Flags
+
+Line 7: CPU cores limit
 
 We simply modify the options directly in the txt, this will affect the script **(after modifying the options it is advisable to restart the script if we have it open)**.
 
@@ -51,6 +54,7 @@ false
 server.jar
 2048
 true
+unlimited
 ```
 Línea 1: Idioma
 
@@ -63,5 +67,7 @@ Línea 4: Archivo JAR
 Línea 5: Memoria RAM
 
 Línea 6: Aikar Flags
+
+Línea 7: Límite de núcleos del procesador
 
 Simplemente modificamos las opciones directamente en el txt, esto afectará al script **(después de modificar las opciones es recomendable reiniciar el script si lo tenemos abierto)**.
